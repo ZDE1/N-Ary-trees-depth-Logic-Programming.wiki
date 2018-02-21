@@ -1,4 +1,4 @@
-Welcome to "K-Ary tree depth_Logic-Programming" wiki!
+Welcome to "N-Ary tree depth_Logic-Programming" wiki!
 
 Structure : [ Father node , [ List of Children ] ] :
 each father "node" must have a list of children, if the father "node" has no children then the list of his children will be empty : [ ];
